@@ -1,37 +1,4 @@
 {
-  "players": {
-    "873313606790443159": {
-      "stamina": 50,
-      "lastStaminaTick": 1777059541659,
-      "lastChannelId": "1494761956765077514",
-      "cooldowns": {
-        "card": 0,
-        "expedition": 0,
-        "raid": 0
-      },
-      "bossPrefs": []
-    },
-    "258710707900645379": {
-      "stamina": 50,
-      "lastStaminaTick": 1777059304496,
-      "lastChannelId": "1494761956765077514",
-      "cooldowns": {},
-      "raid": {
-        "active": false,
-        "members": {}
-      },
-      "autoAssistant": true
-    }
-  },
-  "notified": {
-    "873313606790443159": {
-      "raid": true,
-      "card": true,
-      "expedition": true,
-      "stamina": true
-    },
-    "258710707900645379": {
-      "stamina": true
-    }
-  }
+  "players": {},
+  "notified": {}
 }

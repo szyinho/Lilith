@@ -1,21 +1,25 @@
 {
-  "name": "luvi-bot",
+  "name": "luvi-tracker-bot",
   "version": "1.0.0",
-  "description": "Luvi Discord utility bot",
+  "description": "Discord bot that tracks Luvi bot cooldowns, stamina, and raids",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js"
   },
-  "keywords": [],
+  "keywords": [
+    "discord",
+    "bot",
+    "luvi",
+    "cooldown-tracker"
+  ],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "engines": {
-    "node": ">=18.0.0"
-  },
+  "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.26.3",
-    "dotenv": "^17.4.2"
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
   }
 }
